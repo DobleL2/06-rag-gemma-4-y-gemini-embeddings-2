@@ -1,0 +1,22 @@
+# --- Núcleo del pipeline (camino por defecto: abierto + local) -------------
+chromadb>=0.5
+sentence-transformers>=3.0     # backend de embeddings abierto (CLIP texto+imagen)
+pillow>=10.0
+requests>=2.31
+numpy>=1.26
+tqdm>=4.66
+
+# --- Generación local -------------------------------------------------------
+ollama>=0.3                     # cliente de Ollama (Gemma local)
+
+# --- Evaluación end-to-end (Plano 2: MP-DocVQA) -----------------------------
+pdf2image>=1.17                 # requiere poppler en el sistema (brew install poppler)
+
+# --- Backend opcional de Google (sólo si EMBED_BACKEND/GEN_BACKEND=gemini) ---
+google-genai>=0.3 ; python_version >= "3.9"
+
+# --- Testeo y notebooks -----------------------------------------------------
+pytest>=8.0
+nbconvert>=7.16
+ipykernel>=6.29
+jupyter-client>=8.6
